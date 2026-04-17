@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical Roadmap Canvas Template</title>
+  <style>
+    body { margin: 0; padding: 24px; background: #fff; font-family: "Times New Roman", serif; }
+    .wrap { width: fit-content; margin: 0 auto; }
+    canvas { display: block; background: #fff; border: 1px solid #d1d5db; }
+  </style>
+</head>
+<body>
+  <div class="wrap"><canvas id="roadmap" width="1400" height="980"></canvas></div>
+  <script>
+    const canvas = document.getElementById("roadmap");
+    const ctx = canvas.getContext("2d");
+    function rect(x,y,w,h,fill="#fff",stroke="#111",lw=2){ctx.fillStyle=fill;ctx.fillRect(x,y,w,h);ctx.lineWidth=lw;ctx.strokeStyle=stroke;ctx.strokeRect(x,y,w,h);}
+    function dashedRect(x,y,w,h){ctx.save();ctx.setLineDash([10,10]);ctx.lineWidth=2.4;ctx.strokeStyle="#111";ctx.strokeRect(x,y,w,h);ctx.restore();}
+    function line(x1,y1,x2,y2,arrow=false){ctx.beginPath();ctx.lineWidth=2.4;ctx.strokeStyle="#111";ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();if(arrow){const a=Math.atan2(y2-y1,x2-x1),s=10;ctx.beginPath();ctx.moveTo(x2,y2);ctx.lineTo(x2-s*Math.cos(a-Math.PI/6),y2-s*Math.sin(a-Math.PI/6));ctx.lineTo(x2-s*Math.cos(a+Math.PI/6),y2-s*Math.sin(a+Math.PI/6));ctx.closePath();ctx.fillStyle="#111";ctx.fill();}}
+    function textBlock(text,x,y,maxWidth,font="17px 'Times New Roman'",lineHeight=24,weight="",align="center"){ctx.save();ctx.font=`${weight}${font}`;ctx.fillStyle="#111";ctx.textAlign=align;ctx.textBaseline="middle";const words=text.split(" ");const lines=[];let current="";for(const word of words){const test=current?`${current} ${word}`:word;if(ctx.measureText(test).width>maxWidth&&current){lines.push(current);current=word;}else{current=test;}}if(current)lines.push(current);const startY=y-((lines.length-1)*lineHeight)/2;lines.forEach((t,i)=>ctx.fillText(t,x,startY+i*lineHeight));ctx.restore();}
+    ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);
+    rect(70,36,210,70,"#f3f4f6"); rect(280,36,840,70,"#f3f4f6"); rect(1120,36,210,70,"#f3f4f6");
+    textBlock("Research Stage",175,71,150,"22px 'Times New Roman'",24,"700 ");
+    textBlock("Main Research Content",700,71,300,"22px 'Times New Roman'",24,"700 ");
+    textBlock("Research Methods",1225,71,180,"22px 'Times New Roman'",24,"700 ");
+    line(280,106,280,920); line(1120,106,1120,920);
+    rect(110,180,130,110); rect(110,430,130,110); rect(110,725,130,110);
+    textBlock("Theoretical Analysis",175,235,90,"20px 'Times New Roman'",24,"700 ");
+    textBlock("Model Analysis",175,485,90,"20px 'Times New Roman'",24,"700 ");
+    textBlock("Conclusion",175,780,90,"20px 'Times New Roman'",24,"700 ");
+    rect(1160,190,130,95); rect(1160,470,130,95); rect(1160,735,130,95);
+    textBlock("Literature Research",1225,237,90,"18px 'Times New Roman'");
+    textBlock("Conceptual Modelling",1225,517,92,"18px 'Times New Roman'");
+    textBlock("Proposal Synthesis",1225,782,92,"18px 'Times New Roman'");
+    rect(420,126,560,105); rect(420,126,560,38,"#f3f4f6");
+    textBlock("Introduction",700,145,220,"22px 'Times New Roman'",24,"700 ");
+    textBlock("Research background, significance, feasibility, and proposal logic",700,193,500,"17px 'Times New Roman'");
+    rect(390,276,275,110); rect(390,276,275,34,"#f3f4f6");
+    textBlock("Literature review",527.5,293,180,"18px 'Times New Roman'");
+    textBlock("Digital platform capability",527.5,332,220,"16px 'Times New Roman'");
+    textBlock("Supply chain integration",527.5,356,220,"16px 'Times New Roman'");
+    textBlock("Operational performance",527.5,380,220,"16px 'Times New Roman'");
+    rect(735,276,285,110); rect(735,276,285,34,"#f3f4f6");
+    textBlock("Methodological basis",877.5,293,200,"18px 'Times New Roman'");
+    textBlock("Questionnaire design",877.5,332,230,"16px 'Times New Roman'");
+    textBlock("SEM measurement and structural model",877.5,356,240,"16px 'Times New Roman'");
+    textBlock("AMOS-based proposal workflow",877.5,380,230,"16px 'Times New Roman'");
+    line(700,231,700,255,true); line(527.5,386,527.5,410); line(877.5,386,877.5,410); line(527.5,410,877.5,410); line(702.5,410,702.5,432,true);
+    dashedRect(440,448,520,255); rect(465,480,470,82); rect(465,580,470,82);
+    textBlock("Stage 1: Core model construction",700,512,280,"21px 'Times New Roman'",24,"700 ");
+    textBlock("Define digital platform capabilities and build the integration-performance path",700,540,400,"15px 'Times New Roman'");
+    textBlock("Stage 2: Hypothesis development",700,612,280,"21px 'Times New Roman'",24,"700 ");
+    textBlock("Link capability dimensions to internal and external integration and then to operational performance",700,642,395,"15px 'Times New Roman'");
+    textBlock("Conceptual model for the proposal",700,686,280,"17px 'Times New Roman'");
+    line(700,703,700,733,true); dashedRect(440,748,520,170); rect(465,785,470,82); rect(465,878,470,48);
+    textBlock("Stage 3: Proposal completion",700,817,280,"21px 'Times New Roman'",24,"700 ");
+    textBlock("Method justification, expected contribution, and final submission-ready structure",700,845,395,"15px 'Times New Roman'");
+    textBlock("Integrated conclusion and research roadmap",700,902,320,"17px 'Times New Roman'");
+  </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: #ffffff; stroke: #111111; stroke-width: 2.4; }
+      .line { fill: none; stroke: #111111; stroke-width: 2.6; }
+      .arrow { fill: #111111; }
+      .title { font-family: "Times New Roman", serif; font-size: 24px; font-weight: 700; fill: #111111; }
+      .body { font-family: "Times New Roman", serif; font-size: 18px; fill: #111111; }
+      .path { font-family: "Times New Roman", serif; font-size: 17px; fill: #111111; }
+      .center { text-anchor: middle; dominant-baseline: middle; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1400" height="720"/>
+  <rect class="box" x="80" y="185" width="330" height="330"/>
+  <text class="title center" x="245" y="225">Digital Platform Capability</text>
+  <rect class="box" x="120" y="280" width="250" height="70"/>
+  <rect class="box" x="120" y="372" width="250" height="70"/>
+  <rect class="box" x="120" y="464" width="250" height="70"/>
+  <text class="body center" x="245" y="315">Information sharing</text>
+  <text class="body center" x="245" y="407">Process coordination</text>
+  <text class="body center" x="245" y="499">Visibility and transparency</text>
+  <rect class="box" x="545" y="70" width="310" height="100"/>
+  <text class="title center" x="700" y="110">Research hypotheses</text>
+  <text class="body center" x="700" y="140">H1a-H1c, H2a-H2c, H3a-H3c</text>
+  <rect class="box" x="525" y="185" width="350" height="330"/>
+  <text class="title center" x="700" y="225">Supply Chain Integration</text>
+  <rect class="box" x="575" y="280" width="250" height="90"/>
+  <rect class="box" x="575" y="390" width="250" height="90"/>
+  <text class="body center" x="700" y="315">Internal integration</text>
+  <text class="body center" x="700" y="350">H1a-H1c (+)</text>
+  <text class="body center" x="700" y="425">External integration</text>
+  <text class="body center" x="700" y="460">H2a-H2c (+)</text>
+  <rect class="box" x="1080" y="265" width="240" height="170"/>
+  <text class="title center" x="1200" y="320">Operational</text>
+  <text class="title center" x="1200" y="356">Performance</text>
+  <text class="body center" x="1200" y="392">Delivery, quality,</text>
+  <text class="body center" x="1200" y="420">flexibility, responsiveness</text>
+  <line class="line" x1="410" y1="350" x2="525" y2="350"/>
+  <polygon class="arrow" points="525,350 509,342 509,358"/>
+  <text class="path center" x="467" y="328">H1a-H1c (+)</text>
+  <line class="line" x1="410" y1="435" x2="525" y2="435"/>
+  <polygon class="arrow" points="525,435 509,427 509,443"/>
+  <text class="path center" x="467" y="462">H2a-H2c (+)</text>
+  <line class="line" x1="855" y1="350" x2="1080" y2="350"/>
+  <polygon class="arrow" points="1080,350 1064,342 1064,358"/>
+  <text class="path center" x="968" y="328">H3a-H3c (+)</text>
+  <line class="line" x1="700" y1="170" x2="700" y2="185"/>
+  <polygon class="arrow" points="700,185 692,169 708,169"/>
+  <line class="line" x1="245" y1="515" x2="245" y2="600"/>
+  <line class="line" x1="245" y1="600" x2="1200" y2="600"/>
+  <line class="line" x1="1200" y1="600" x2="1200" y2="435"/>
+  <polygon class="arrow" points="1200,435 1192,451 1208,451"/>
+  <text class="path center" x="720" y="626">H4 (+): direct capability-performance link</text>
+</svg>

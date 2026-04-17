@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #f3f4f6; stroke: #111111; stroke-width: 2; }
+      .box { fill: #ffffff; stroke: #111111; stroke-width: 2; }
+      .dash { fill: none; stroke: #111111; stroke-width: 2.4; stroke-dasharray: 10 10; }
+      .line { fill: none; stroke: #111111; stroke-width: 2.4; }
+      .arrow { fill: #111111; }
+      .title { font-family: "Times New Roman", serif; font-size: 22px; font-weight: 700; fill: #111111; }
+      .sub { font-family: "Times New Roman", serif; font-size: 17px; fill: #111111; }
+      .tiny { font-family: "Times New Roman", serif; font-size: 15px; fill: #111111; }
+      .stage { font-family: "Times New Roman", serif; font-size: 20px; font-weight: 700; fill: #111111; }
+      .center { text-anchor: middle; dominant-baseline: middle; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1400" height="980"/>
+  <rect class="head" x="70" y="36" width="210" height="70"/>
+  <rect class="head" x="280" y="36" width="840" height="70"/>
+  <rect class="head" x="1120" y="36" width="210" height="70"/>
+  <text class="title center" x="175" y="71">Research Stage</text>
+  <text class="title center" x="700" y="71">Main Research Content</text>
+  <text class="title center" x="1225" y="71">Research Methods</text>
+  <line class="line" x1="280" y1="106" x2="280" y2="920"/>
+  <line class="line" x1="1120" y1="106" x2="1120" y2="920"/>
+  <rect class="box" x="110" y="180" width="130" height="110"/>
+  <rect class="box" x="110" y="430" width="130" height="110"/>
+  <rect class="box" x="110" y="725" width="130" height="110"/>
+  <text class="stage center" x="175" y="235">Theoretical</text>
+  <text class="stage center" x="175" y="263">Analysis</text>
+  <text class="stage center" x="175" y="485">Model</text>
+  <text class="stage center" x="175" y="513">Analysis</text>
+  <text class="stage center" x="175" y="780">Conclusion</text>
+  <rect class="box" x="1160" y="190" width="130" height="95"/>
+  <rect class="box" x="1160" y="470" width="130" height="95"/>
+  <rect class="box" x="1160" y="735" width="130" height="95"/>
+  <text class="sub center" x="1225" y="225">Literature</text>
+  <text class="sub center" x="1225" y="250">Research</text>
+  <text class="sub center" x="1225" y="505">Conceptual</text>
+  <text class="sub center" x="1225" y="530">Modelling</text>
+  <text class="sub center" x="1225" y="770">Proposal</text>
+  <text class="sub center" x="1225" y="795">Synthesis</text>
+  <rect class="box" x="420" y="126" width="560" height="105"/>
+  <rect class="head" x="420" y="126" width="560" height="38"/>
+  <text class="title center" x="700" y="145">Introduction</text>
+  <text class="sub center" x="700" y="190">Research background, significance, feasibility, and proposal logic</text>
+  <rect class="box" x="390" y="276" width="275" height="110"/>
+  <rect class="head" x="390" y="276" width="275" height="34"/>
+  <text class="sub center" x="527.5" y="293">Literature review</text>
+  <text class="tiny center" x="527.5" y="334">Digital platform capability</text>
+  <text class="tiny center" x="527.5" y="356">Supply chain integration</text>
+  <text class="tiny center" x="527.5" y="378">Operational performance</text>
+  <rect class="box" x="735" y="276" width="285" height="110"/>
+  <rect class="head" x="735" y="276" width="285" height="34"/>
+  <text class="sub center" x="877.5" y="293">Methodological basis</text>
+  <text class="tiny center" x="877.5" y="334">Questionnaire design</text>
+  <text class="tiny center" x="877.5" y="356">SEM measurement and structural model</text>
+  <text class="tiny center" x="877.5" y="378">AMOS-based proposal workflow</text>
+  <line class="line" x1="700" y1="231" x2="700" y2="255"/>
+  <polygon class="arrow" points="700,271 692,255 708,255"/>
+  <line class="line" x1="527.5" y1="386" x2="527.5" y2="410"/>
+  <line class="line" x1="877.5" y1="386" x2="877.5" y2="410"/>
+  <line class="line" x1="527.5" y1="410" x2="877.5" y2="410"/>
+  <line class="line" x1="702.5" y1="410" x2="702.5" y2="432"/>
+  <polygon class="arrow" points="702.5,448 694.5,432 710.5,432"/>
+  <rect class="dash" x="440" y="448" width="520" height="225"/>
+  <rect class="box" x="465" y="485" width="470" height="66"/>
+  <rect class="box" x="465" y="565" width="470" height="66"/>
+  <text class="title center" x="700" y="518">Stage 1: Core model construction</text>
+  <text class="tiny center" x="700" y="542">Define digital platform capabilities and build the integration-performance path</text>
+  <text class="title center" x="700" y="598">Stage 2: Hypothesis development</text>
+  <text class="tiny center" x="700" y="622">Link capability dimensions to internal and external integration and then to operational performance</text>
+  <text class="sub center" x="700" y="656">Conceptual model for the proposal</text>
+  <line class="line" x1="700" y1="673" x2="700" y2="703"/>
+  <polygon class="arrow" points="700,719 692,703 708,703"/>
+  <rect class="dash" x="440" y="719" width="520" height="165"/>
+  <rect class="box" x="465" y="752" width="470" height="56"/>
+  <rect class="box" x="465" y="818" width="470" height="40"/>
+  <text class="title center" x="700" y="780">Stage 3: Proposal completion</text>
+  <text class="tiny center" x="700" y="802">Method justification, expected contribution, and final submission-ready structure</text>
+  <text class="sub center" x="700" y="838">Integrated conclusion and research roadmap</text>
+</svg>

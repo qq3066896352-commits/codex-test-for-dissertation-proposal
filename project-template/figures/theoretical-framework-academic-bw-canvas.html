@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theoretical Framework Canvas Template</title>
+  <style>
+    body { margin: 0; padding: 24px; background: #fff; font-family: "Times New Roman", serif; }
+    .wrap { width: fit-content; margin: 0 auto; }
+    canvas { display: block; background: #fff; border: 1px solid #d1d5db; }
+  </style>
+</head>
+<body>
+  <div class="wrap"><canvas id="framework" width="1400" height="720"></canvas></div>
+  <script>
+    const canvas=document.getElementById("framework"),ctx=canvas.getContext("2d");
+    function rect(x,y,w,h,fill="#fff",stroke="#111",lw=2.4){ctx.fillStyle=fill;ctx.fillRect(x,y,w,h);ctx.lineWidth=lw;ctx.strokeStyle=stroke;ctx.strokeRect(x,y,w,h);}
+    function line(x1,y1,x2,y2,arrow=false){ctx.beginPath();ctx.lineWidth=2.6;ctx.strokeStyle="#111";ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();if(arrow){const a=Math.atan2(y2-y1,x2-x1),s=10;ctx.beginPath();ctx.moveTo(x2,y2);ctx.lineTo(x2-s*Math.cos(a-Math.PI/6),y2-s*Math.sin(a-Math.PI/6));ctx.lineTo(x2-s*Math.cos(a+Math.PI/6),y2-s*Math.sin(a+Math.PI/6));ctx.closePath();ctx.fillStyle="#111";ctx.fill();}}
+    function textBlock(text,x,y,maxWidth,font="18px 'Times New Roman'",lineHeight=24,weight="",align="center"){ctx.save();ctx.font=`${weight}${font}`;ctx.fillStyle="#111";ctx.textAlign=align;ctx.textBaseline="middle";const words=text.split(" ");const lines=[];let current="";for(const word of words){const test=current?`${current} ${word}`:word;if(ctx.measureText(test).width>maxWidth&&current){lines.push(current);current=word;}else{current=test;}}if(current)lines.push(current);const startY=y-((lines.length-1)*lineHeight)/2;lines.forEach((t,i)=>ctx.fillText(t,x,startY+i*lineHeight));ctx.restore();}
+    ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);
+    rect(80,185,330,330); textBlock("Digital Platform Capability",245,225,220,"24px 'Times New Roman'",30,"700 ");
+    rect(120,280,250,70); rect(120,372,250,70); rect(120,464,250,70);
+    textBlock("Information sharing",245,315,180,"18px 'Times New Roman'");
+    textBlock("Process coordination",245,407,180,"18px 'Times New Roman'");
+    textBlock("Visibility and transparency",245,499,190,"18px 'Times New Roman'");
+    rect(545,70,310,100); textBlock("Research hypotheses",700,110,220,"24px 'Times New Roman'",30,"700 "); textBlock("H1a-H1c, H2a-H2c, H3a-H3c",700,142,220,"18px 'Times New Roman'");
+    rect(525,185,350,330); textBlock("Supply Chain Integration",700,225,250,"24px 'Times New Roman'",30,"700 ");
+    rect(575,280,250,90); rect(575,390,250,90);
+    textBlock("Internal integration",700,315,180,"18px 'Times New Roman'"); textBlock("H1a-H1c (+)",700,348,160,"17px 'Times New Roman'");
+    textBlock("External integration",700,425,180,"18px 'Times New Roman'"); textBlock("H2a-H2c (+)",700,458,160,"17px 'Times New Roman'");
+    rect(1080,265,240,170); textBlock("Operational Performance",1200,335,180,"24px 'Times New Roman'",30,"700 "); textBlock("Delivery, quality,",1200,392,150,"18px 'Times New Roman'"); textBlock("flexibility, responsiveness",1200,420,190,"18px 'Times New Roman'");
+    line(410,350,525,350,true); textBlock("H1a-H1c (+)",467,328,120,"17px 'Times New Roman'");
+    line(410,435,525,435,true); textBlock("H2a-H2c (+)",467,462,120,"17px 'Times New Roman'");
+    line(855,350,1080,350,true); textBlock("H3a-H3c (+)",968,328,120,"17px 'Times New Roman'");
+    line(700,170,700,185,true); line(105,515,105,600); line(105,600,1200,600); line(1200,600,1200,435,true);
+    textBlock("H4 (+): direct capability-performance link",680,626,320,"17px 'Times New Roman'");
+  </script>
+</body>
+</html>
